@@ -1,0 +1,2 @@
+-- Ejemplo de datos (ajusta a tus nombres de tablas generadas por Hibernate)
+-- Inserta hoteles y habitaciones manualmente si lo deseas.
